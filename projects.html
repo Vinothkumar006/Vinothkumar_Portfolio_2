@@ -1,0 +1,657 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore the projects of Vinothkumar C, including AI, IoT, Power BI, automation and smart technology projects.">
+
+    <meta name="author" content="Vinothkumar C">
+
+    <title>My Projects | Vinothkumar C</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #080d1c;
+            --card: #111a2e;
+            --text: #f5f7ff;
+            --muted: #a5b0c5;
+            --accent: #42e8e0;
+            --purple: #a78bfa;
+            --border: rgba(255,255,255,0.1);
+        }
+
+        :root[data-theme="light"] {
+            --bg: #f4f7fc;
+            --card: #ffffff;
+            --text: #10182b;
+            --muted: #536078;
+            --accent: #087f91;
+            --purple: #7044c7;
+            --border: rgba(0,0,0,0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--bg);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 27px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--muted);
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--accent);
+        }
+
+        .theme-btn {
+            border: 1px solid var(--border);
+            background: var(--card);
+            color: var(--text);
+            padding: 9px 13px;
+            border-radius: 9px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .hero {
+            padding: 85px 0 55px;
+            text-align: center;
+        }
+
+        .tag {
+            display: inline-block;
+            color: var(--accent);
+            border: 1px solid var(--border);
+            padding: 7px 17px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            line-height: 1.25;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 62px);
+            margin-bottom: 18px;
+        }
+
+        .gradient {
+            background: linear-gradient(90deg, var(--accent), var(--purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .projects {
+            padding: 30px 0 90px;
+        }
+
+        .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .section-heading h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .project-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 27px;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+        }
+
+        .project-number {
+            color: var(--accent);
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            font-size: 22px;
+            margin-bottom: 13px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 17px;
+        }
+
+        .project-card h4 {
+            font-size: 14px;
+            margin: 5px 0 10px;
+            color: var(--accent);
+        }
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 22px;
+        }
+
+        .tech-list span {
+            background: rgba(66,232,224,0.08);
+            color: var(--accent);
+            border: 1px solid var(--border);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .project-footer {
+            margin-top: auto;
+            padding-top: 15px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 65px 20px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            margin-bottom: 80px;
+        }
+
+        .cta h2 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .cta p {
+            color: var(--muted);
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #07121b;
+            padding: 12px 23px;
+            border-radius: 9px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(66,232,224,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 10px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width: 750px) {
+            .navbar {
+                flex-wrap: wrap;
+                padding: 15px 0;
+            }
+
+            nav {
+                order: 3;
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding-top: 60px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            nav a {
+                font-size: 12px;
+            }
+
+            .project-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">VK.</a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button class="theme-btn" id="themeToggle"
+                aria-label="Toggle color theme">☀️</button>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="container">
+
+            <span class="tag">MY WORK & INNOVATIONS</span>
+
+            <h1>Turning Ideas Into <span class="gradient">Reality.</span></h1>
+
+            <p>
+                Every project is an opportunity to learn, experiment and solve
+                real-world problems. Explore my work across electronics,
+                artificial intelligence, data analytics and automation.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>Featured Projects</h2>
+                <p>A collection of my technical projects and learning experiences.</p>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- PROJECT 1 -->
+                <article class="project-card">
+
+                    <div class="project-number">PROJECT 01 / IoT + AI</div>
+
+                    <h3>Open Mine Disaster Prediction and Rescue System</h3>
+
+                    <p>
+                        A smart monitoring and disaster-response concept
+                        designed to improve safety in open-pit mining areas.
+                        Sensors collect environmental and site-condition data,
+                        which is displayed through a monitoring dashboard.
+                    </p>
+
+                    <p>
+                        The system aims to provide early warnings for dangerous
+                        conditions such as possible landslides and floods.
+                        After a disaster occurs, a rover enters the affected
+                        area, collects information about the conditions and
+                        sends data to the control room to support rescue teams.
+                    </p>
+
+                    <h4>Technologies & Concepts</h4>
+
+                    <div class="tech-list">
+                        <span>IoT Sensors</span>
+                        <span>Arduino / Embedded Systems</span>
+                        <span>Dashboard</span>
+                        <span>Disaster Prediction</span>
+                        <span>Rover Technology</span>
+                    </div>
+
+                    <div class="project-footer">
+                        Focus: Mine safety, early warning and rescue support
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 2 -->
+                <article class="project-card">
+
+                    <div class="project-number">PROJECT 02 / DATA ANALYTICS</div>
+
+                    <h3>Global Inequality Analysis Dashboard</h3>
+
+                    <p>
+                        An interactive Power BI dashboard designed to explore
+                        global inequality trends across different countries
+                        and years using Gini index data.
+                    </p>
+
+                    <p>
+                        The dashboard compares countries, highlights inequality
+                        indicators and presents insights through charts,
+                        geographical maps and analytical measures. It helps
+                        users explore patterns and understand differences
+                        between countries.
+                    </p>
+
+                    <h4>Technologies & Concepts</h4>
+
+                    <div class="tech-list">
+                        <span>Power BI</span>
+                        <span>Data Visualization</span>
+                        <span>CSV Dataset</span>
+                        <span>Gini Index</span>
+                        <span>Data Analysis</span>
+                    </div>
+
+                    <div class="project-footer">
+                        Focus: Data-driven insights and interactive reporting
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 3 -->
+                <article class="project-card">
+
+                    <div class="project-number">PROJECT 03 / ROBOTICS</div>
+
+                    <h3>Arduino-Based Smart Waste Collecting Robot</h3>
+
+                    <p>
+                        A robotics project exploring the use of Arduino-based
+                        control for a smart waste collection mechanism.
+                        The work includes developing and understanding a
+                        robotic arm mechanism for handling waste.
+                    </p>
+
+                    <p>
+                        The project focuses on embedded-system control,
+                        electronic interfacing and the practical application
+                        of robotics for waste management.
+                    </p>
+
+                    <h4>Technologies & Concepts</h4>
+
+                    <div class="tech-list">
+                        <span>Arduino Uno</span>
+                        <span>Robotics</span>
+                        <span>Embedded C</span>
+                        <span>Electronic Interfacing</span>
+                    </div>
+
+                    <div class="project-footer">
+                        Focus: Robotics and smart waste handling
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 4 -->
+                <article class="project-card">
+
+                    <div class="project-number">PROJECT 04 / SMART CAMPUS</div>
+
+                    <h3>Integrated Smart Campus Resource Management System</h3>
+
+                    <p>
+                        A smart campus system concept focused on improving
+                        the management and monitoring of institutional
+                        resources through technology.
+                    </p>
+
+                    <p>
+                        The idea explores how connected systems and digital
+                        monitoring can help manage campus resources more
+                        efficiently and support better resource utilization.
+                    </p>
+
+                    <h4>Technologies & Concepts</h4>
+
+                    <div class="tech-list">
+                        <span>IoT</span>
+                        <span>Smart Monitoring</span>
+                        <span>Automation</span>
+                        <span>Resource Management</span>
+                    </div>
+
+                    <div class="project-footer">
+                        Focus: Smart infrastructure and resource efficiency
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 5 -->
+                <article class="project-card">
+
+                    <div class="project-number">PROJECT 05 / AGENTIC AI</div>
+
+                    <h3>FactoryShield AI – FactoryMind</h3>
+
+                    <p>
+                        An autonomous multi-agent AI solution proposed for
+                        intelligent industrial operations. The system is
+                        designed to coordinate specialised agents for
+                        machine monitoring, predictive maintenance,
+                        inventory management and production planning.
+                    </p>
+
+                    <p>
+                        It aims to identify operational disruptions,
+                        investigate possible root causes, generate recovery
+                        strategies and verify recovery results. This project
+                        was developed as a proposed solution for the
+                        GENISYS '27 hackathon problem statement.
+                    </p>
+
+                    <h4>Technologies & Concepts</h4>
+
+                    <div class="tech-list">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>LangGraph</span>
+                        <span>Machine Learning</span>
+                        <span>Scikit-learn</span>
+                        <span>XGBoost</span>
+                        <span>OR-Tools</span>
+                        <span>SimPy</span>
+                        <span>PostgreSQL</span>
+                    </div>
+
+                    <div class="project-footer">
+                        GENISYS '27 | Team: TRICKY TRIOS | PS 07 – FactoryMind
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 6 -->
+                <article class="project-card">
+
+                    <div class="project-number">PROJECT 06 / AUTOMATION</div>
+
+                    <h3>AI-Powered Email Automation Using n8n</h3>
+
+                    <p>
+                        An automation workflow concept that combines chatbot
+                        input, AI-generated email content and automated
+                        email delivery.
+                    </p>
+
+                    <p>
+                        The workflow uses AI to generate suitable email
+                        subjects and HTML message content. It is designed
+                        to send personalised messages to multiple recipients,
+                        reducing repetitive manual email tasks.
+                    </p>
+
+                    <h4>Technologies & Concepts</h4>
+
+                    <div class="tech-list">
+                        <span>n8n</span>
+                        <span>AI Integration</span>
+                        <span>ChatGPT</span>
+                        <span>Workflow Automation</span>
+                        <span>Email Automation</span>
+                    </div>
+
+                    <div class="project-footer">
+                        Focus: AI-assisted communication and automation
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="cta">
+
+            <h2>Have an Idea? Let's Build It.</h2>
+
+            <p>
+                I am always interested in exploring new technologies,
+                collaborating on innovative ideas and solving practical
+                challenges.
+            </p>
+
+            <a href="contact.html" class="btn">Let's Connect</a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Vinothkumar C. Designed with curiosity and creativity.</p>
+</footer>
+
+<script>
+    const themeToggle = document.getElementById("themeToggle");
+
+    const savedTheme = localStorage.getItem("thiranex-theme");
+
+    if (savedTheme) {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+    }
+
+    function updateThemeIcon() {
+        const currentTheme =
+            document.documentElement.getAttribute("data-theme");
+
+        themeToggle.textContent =
+            currentTheme === "light" ? "🌙" : "☀️";
+    }
+
+    updateThemeIcon();
+
+    themeToggle.addEventListener("click", () => {
+        const currentTheme =
+            document.documentElement.getAttribute("data-theme");
+
+        const newTheme =
+            currentTheme === "light" ? "dark" : "light";
+
+        document.documentElement.setAttribute("data-theme", newTheme);
+
+        localStorage.setItem("thiranex-theme", newTheme);
+
+        updateThemeIcon();
+    });
+</script>
+
+</body>
+</html>

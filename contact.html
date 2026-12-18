@@ -1,0 +1,583 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact Vinothkumar C for collaborations, internships, opportunities, innovative projects and technology discussions.">
+
+    <meta name="author" content="Vinothkumar C">
+
+    <title>Contact Me | Vinothkumar C</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #080d1c;
+            --card: #111a2e;
+            --text: #f5f7ff;
+            --muted: #a5b0c5;
+            --accent: #42e8e0;
+            --purple: #a78bfa;
+            --border: rgba(255,255,255,0.1);
+        }
+
+        :root[data-theme="light"] {
+            --bg: #f4f7fc;
+            --card: #ffffff;
+            --text: #10182b;
+            --muted: #536078;
+            --accent: #087f91;
+            --purple: #7044c7;
+            --border: rgba(0,0,0,0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--bg);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 27px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--muted);
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--accent);
+        }
+
+        .theme-btn {
+            border: 1px solid var(--border);
+            background: var(--card);
+            color: var(--text);
+            padding: 9px 13px;
+            border-radius: 9px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 0 50px;
+        }
+
+        .tag {
+            display: inline-block;
+            color: var(--accent);
+            border: 1px solid var(--border);
+            padding: 7px 17px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            line-height: 1.3;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 60px);
+            margin-bottom: 18px;
+        }
+
+        .gradient {
+            background: linear-gradient(90deg, var(--accent), var(--purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--muted);
+        }
+
+        .contact-section {
+            padding: 30px 0 90px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 30px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .intro {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+        }
+
+        .info-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: rgba(66,232,224,0.1);
+            border-radius: 10px;
+            font-size: 19px;
+        }
+
+        .info-item h3 {
+            font-size: 15px;
+            margin-bottom: 3px;
+        }
+
+        .info-item p,
+        .info-item a {
+            color: var(--muted);
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        .info-item a:hover {
+            color: var(--accent);
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 9px 14px;
+            color: var(--muted);
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border-radius: 9px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(66,232,224,0.08);
+        }
+
+        textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: var(--muted);
+            opacity: 0.7;
+        }
+
+        .submit-btn {
+            width: 100%;
+            border: none;
+            background: var(--accent);
+            color: #07121b;
+            padding: 14px;
+            border-radius: 9px;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(66,232,224,0.2);
+        }
+
+        .note {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 14px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 10px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width: 800px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                flex-wrap: wrap;
+                padding: 15px 0;
+            }
+
+            nav {
+                order: 3;
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .hero {
+                padding-top: 60px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">VK.</a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <button class="theme-btn" id="themeToggle"
+                aria-label="Toggle color theme">☀️</button>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="container">
+
+            <span class="tag">LET'S CONNECT</span>
+
+            <h1>Let's Start a <span class="gradient">Conversation.</span></h1>
+
+            <p>
+                Have an idea, an opportunity or an interesting project?
+                I would be happy to connect, exchange ideas and explore
+                possibilities together.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+
+            <div class="contact-grid">
+
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-info">
+
+                    <h2>Get in Touch</h2>
+
+                    <p class="intro">
+                        Feel free to reach out for internships,
+                        collaborations, project discussions and
+                        technology-related opportunities.
+                    </p>
+
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:vinothchinnasami@gmail.com">
+                                vinothchinnasami@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">💼</div>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <a href="https://www.linkedin.com/in/vinothkumar-chinnasami-269162358"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Connect with me on LinkedIn
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">💻</div>
+                        <div>
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/Vinothkumar006"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore my GitHub projects
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Karur, Tamil Nadu, India</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/vinothkumar-chinnasami-269162358"
+                           target="_blank"
+                           rel="noopener noreferrer">LinkedIn ↗</a>
+
+                        <a href="https://github.com/Vinothkumar006"
+                           target="_blank"
+                           rel="noopener noreferrer">GitHub ↗</a>
+
+                        <a href="mailto:vinothchinnasami@gmail.com">Email ↗</a>
+                    </div>
+
+                </div>
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form">
+
+                    <h2>Send Me a Message</h2>
+
+                    <p class="intro">
+                        Fill in the details below. Your message will be
+                        sent to my email address.
+                    </p>
+
+                    <form action="https://formsubmit.co/vinothchinnasami@gmail.com"
+                          method="POST">
+
+                        <input type="hidden" name="_subject"
+                               value="New Message from Vinothkumar's Portfolio">
+
+                        <input type="hidden" name="_captcha"
+                               value="false">
+
+                        <input type="hidden" name="_template"
+                               value="table">
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text"
+                                   id="name"
+                                   name="name"
+                                   placeholder="Enter your full name"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   placeholder="Enter your email address"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text"
+                                   id="subject"
+                                   name="subject"
+                                   placeholder="What would you like to discuss?"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message"
+                                      name="message"
+                                      placeholder="Write your message here..."
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Send Message →
+                        </button>
+
+                    </form>
+
+                    <p class="note">
+                        Your message will be processed through FormSubmit.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Vinothkumar C. Designed with curiosity and creativity.</p>
+</footer>
+
+<script>
+    const themeToggle = document.getElementById("themeToggle");
+
+    const savedTheme = localStorage.getItem("thiranex-theme");
+
+    if (savedTheme) {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+    }
+
+    function updateThemeIcon() {
+        const currentTheme =
+            document.documentElement.getAttribute("data-theme");
+
+        themeToggle.textContent =
+            currentTheme === "light" ? "🌙" : "☀️";
+    }
+
+    updateThemeIcon();
+
+    themeToggle.addEventListener("click", () => {
+        const currentTheme =
+            document.documentElement.getAttribute("data-theme");
+
+        const newTheme =
+            currentTheme === "light" ? "dark" : "light";
+
+        document.documentElement.setAttribute("data-theme", newTheme);
+
+        localStorage.setItem("thiranex-theme", newTheme);
+
+        updateThemeIcon();
+    });
+</script>
+
+</body>
+</html>

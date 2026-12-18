@@ -1,0 +1,1021 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the technical skills of Vinothkumar C, including programming, web development, AI, machine learning, IoT and embedded systems.">
+
+    <meta name="author" content="Vinothkumar C">
+    <meta name="theme-color" content="#080d1c">
+
+    <title>My Skills | Vinothkumar C</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+    /* =====================================
+       1. CSS VARIABLES
+    ===================================== */
+
+    :root {
+        color-scheme: dark;
+
+        --bg: #080d1c;
+        --surface: #10182b;
+        --surface-alt: #17243b;
+
+        --text: #f5f7ff;
+        --muted: #aab5cc;
+
+        --accent: #67e8f9;
+        --secondary: #a78bfa;
+
+        --border: #293751;
+        --header-bg: rgba(8,13,28,0.94);
+
+        --shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+        --radius: 16px;
+        --transition: 0.3s ease;
+    }
+
+    :root[data-theme="light"] {
+        color-scheme: light;
+
+        --bg: #f5f7ff;
+        --surface: #ffffff;
+        --surface-alt: #eaf0fb;
+
+        --text: #172033;
+        --muted: #536078;
+
+        --accent: #2563eb;
+        --secondary: #7c3aed;
+
+        --border: #d8deeb;
+        --header-bg: rgba(245,247,255,0.94);
+
+        --shadow: 0 15px 40px rgba(35,55,90,0.10);
+    }
+
+    /* =====================================
+       2. GLOBAL STYLES
+    ===================================== */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'DM Sans', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.7;
+
+        transition: background var(--transition),
+                    color var(--transition);
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    button {
+        font: inherit;
+        cursor: pointer;
+    }
+
+    .container {
+        width: min(1100px, 90%);
+        margin: auto;
+    }
+
+    /* =====================================
+       3. NAVIGATION - FLEXBOX
+    ===================================== */
+
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+
+        background: var(--header-bg);
+        border-bottom: 1px solid var(--border);
+
+        backdrop-filter: blur(15px);
+    }
+
+    nav {
+        min-height: 75px;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    .logo {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 27px;
+        font-weight: 800;
+        color: var(--accent);
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 14px;
+        width: 100%;
+
+        list-style: none;
+    }
+
+    .nav-links a {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+        transition: var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--accent);
+    }
+
+    #themeToggle {
+        padding: 9px 15px;
+
+        border: 1px solid var(--border);
+        border-radius: 30px;
+
+        background: var(--surface);
+        color: var(--text);
+
+        font-size: 13px;
+        font-weight: 700;
+
+        white-space: nowrap;
+        transition: var(--transition);
+    }
+
+    #themeToggle:hover {
+        border-color: var(--accent);
+        transform: translateY(-2px);
+    }
+
+    /* =====================================
+       4. PAGE INTRO
+    ===================================== */
+
+    .page-intro {
+        padding: 75px 0 50px;
+        text-align: center;
+
+        background:
+            radial-gradient(
+                ellipse at center,
+                rgba(103,232,249,0.10),
+                transparent 65%
+            );
+    }
+
+    .tag {
+        color: var(--accent);
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .page-intro h1 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(36px, 7vw, 60px);
+        margin: 15px 0;
+    }
+
+    .gradient-text {
+        background: linear-gradient(
+            90deg,
+            var(--accent),
+            var(--secondary)
+        );
+
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+    }
+
+    .page-intro p {
+        max-width: 650px;
+        margin: auto;
+        color: var(--muted);
+    }
+
+    /* =====================================
+       5. SECTION HEADINGS
+    ===================================== */
+
+    section {
+        padding: 65px 0;
+    }
+
+    .section-heading {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(27px, 5vw, 38px);
+    }
+
+    .section-heading p {
+        color: var(--muted);
+        margin-top: 8px;
+    }
+
+    /* =====================================
+       6. SKILLS GRID
+    ===================================== */
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .skill-card {
+        padding: 25px;
+
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+
+        box-shadow: var(--shadow);
+
+        transition: var(--transition);
+    }
+
+    .skill-card:hover {
+        transform: translateY(-6px);
+        border-color: var(--accent);
+    }
+
+    .skill-icon {
+        font-size: 32px;
+        margin-bottom: 12px;
+    }
+
+    .skill-card h3 {
+        color: var(--accent);
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .skill-card p {
+        color: var(--muted);
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .skill-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .skill-tags span {
+        padding: 6px 11px;
+
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+
+        border-radius: 20px;
+
+        color: var(--text);
+        font-size: 12px;
+    }
+
+    /* =====================================
+       7. TECHNICAL KNOWLEDGE
+    ===================================== */
+
+    .knowledge {
+        background: var(--surface-alt);
+    }
+
+    .knowledge-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .knowledge-card {
+        padding: 25px;
+
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+
+        background: var(--surface);
+
+        transition: var(--transition);
+    }
+
+    .knowledge-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-4px);
+    }
+
+    .knowledge-card h3 {
+        color: var(--accent);
+        margin-bottom: 12px;
+    }
+
+    .knowledge-card p {
+        color: var(--muted);
+        font-size: 14px;
+    }
+
+    /* =====================================
+       8. LEARNING MINDSET
+    ===================================== */
+
+    .learning-card {
+        max-width: 850px;
+        margin: auto;
+
+        padding: 35px;
+
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-left: 4px solid var(--accent);
+
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+
+        text-align: center;
+    }
+
+    .learning-card h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        margin-bottom: 15px;
+    }
+
+    .learning-card p {
+        color: var(--muted);
+    }
+
+    /* =====================================
+       9. CALL TO ACTION
+    ===================================== */
+
+    .cta {
+        text-align: center;
+        padding: 60px 0 80px;
+    }
+
+    .cta h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .cta p {
+        color: var(--muted);
+        margin-bottom: 25px;
+    }
+
+    .cta-button {
+        display: inline-block;
+
+        padding: 13px 25px;
+
+        border-radius: 8px;
+
+        background: linear-gradient(90deg,#2563eb,#7c3aed);
+        color: white;
+
+        font-weight: 700;
+        transition: var(--transition);
+    }
+
+    .cta-button:hover {
+        transform: translateY(-4px);
+    }
+
+    /* =====================================
+       10. FOOTER
+    ===================================== */
+
+    footer {
+        padding: 30px 15px;
+        text-align: center;
+
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+    }
+
+    .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        gap: 25px;
+        margin: 15px 0;
+    }
+
+    .social-links a {
+        color: var(--accent);
+    }
+
+    /* =====================================
+       11. TABLET RESPONSIVE
+    ===================================== */
+
+    @media (min-width: 600px) {
+
+        .skills-grid,
+        .knowledge-grid {
+            grid-template-columns: repeat(2, minmax(0,1fr));
+        }
+
+    }
+
+    /* =====================================
+       12. DESKTOP RESPONSIVE
+    ===================================== */
+
+    @media (min-width: 900px) {
+
+        nav {
+            flex-wrap: nowrap;
+            padding: 0;
+        }
+
+        .nav-links {
+            width: auto;
+            justify-content: flex-end;
+            gap: 24px;
+        }
+
+        .skills-grid {
+            grid-template-columns: repeat(3, minmax(0,1fr));
+        }
+
+        .knowledge-grid {
+            grid-template-columns: repeat(2, minmax(0,1fr));
+        }
+
+    }
+
+    /* =====================================
+       13. ACCESSIBILITY
+    ===================================== */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        *,
+        *::before,
+        *::after {
+            scroll-behavior: auto !important;
+            transition-duration: 0.01ms !important;
+        }
+
+    }
+
+    </style>
+</head>
+
+<body>
+
+<!-- =====================================
+     HEADER
+===================================== -->
+
+<header>
+
+    <div class="container">
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html" class="logo">VK.</a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
+
+                <li><a href="projects.html">Projects</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <button id="themeToggle"
+                    type="button"
+                    aria-label="Switch to light theme"
+                    aria-pressed="false">
+                ☀️ Light Mode
+            </button>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+<!-- =====================================
+     PAGE INTRO
+===================================== -->
+
+<section class="page-intro">
+
+    <div class="container">
+
+        <p class="tag">My Technical Journey</p>
+
+        <h1>
+            My <span class="gradient-text">Skills</span>
+        </h1>
+
+        <p>
+            A collection of technologies, tools and concepts
+            that I explore and use to transform ideas into
+            practical solutions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     TECHNICAL SKILLS
+===================================== -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Technical Skills</h2>
+
+            <p>
+                Technologies I have explored through learning
+                and practical projects.
+            </p>
+
+        </div>
+
+        <div class="skills-grid">
+
+            <article class="skill-card">
+
+                <div class="skill-icon">💻</div>
+
+                <h3>Programming Languages</h3>
+
+                <p>
+                    Developing programming fundamentals,
+                    logical thinking and problem-solving skills.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>C</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">🌐</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Building responsive websites and
+                    interactive user interfaces.
+                </p>
+
+                <div class="skill-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Responsive Design</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">🤖</div>
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+                    Exploring AI concepts and intelligent
+                    applications for real-world challenges.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Generative AI</span>
+                    <span>AI Agents</span>
+                    <span>Prompt Engineering</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">🧠</div>
+
+                <h3>Machine Learning</h3>
+
+                <p>
+                    Learning data-driven methods for prediction,
+                    analysis and intelligent decision-making.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Scikit-learn</span>
+                    <span>Data Analysis</span>
+                    <span>Prediction Models</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">⚡</div>
+
+                <h3>Electronics and Embedded Systems</h3>
+
+                <p>
+                    Exploring hardware concepts and
+                    microcontroller-based applications.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Arduino</span>
+                    <span>IoT</span>
+                    <span>Sensors</span>
+                    <span>Embedded Systems</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">📊</div>
+
+                <h3>Data Visualization</h3>
+
+                <p>
+                    Representing information through
+                    interactive dashboards and visual analytics.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Power BI</span>
+                    <span>Charts</span>
+                    <span>Data Visualization</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">🗄️</div>
+
+                <h3>Database Management</h3>
+
+                <p>
+                    Understanding structured data storage
+                    and database operations.
+                </p>
+
+                <div class="skill-tags">
+                    <span>PostgreSQL</span>
+                    <span>SQL</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">🔧</div>
+
+                <h3>Development Tools</h3>
+
+                <p>
+                    Using development environments and
+                    collaboration tools for project development.
+                </p>
+
+                <div class="skill-tags">
+                    <span>VS Code</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">⚙️</div>
+
+                <h3>Automation and Workflows</h3>
+
+                <p>
+                    Exploring workflow automation and
+                    integrations to simplify repetitive tasks.
+                </p>
+
+                <div class="skill-tags">
+                    <span>n8n</span>
+                    <span>API Integration</span>
+                    <span>Automation</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     ADDITIONAL KNOWLEDGE
+===================================== -->
+
+<section class="knowledge">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Areas of Interest</h2>
+
+            <p>
+                Technologies and concepts I enjoy exploring.
+            </p>
+
+        </div>
+
+        <div class="knowledge-grid">
+
+            <article class="knowledge-card">
+
+                <h3>🚀 Agentic AI Systems</h3>
+
+                <p>
+                    Interested in multi-agent architectures,
+                    intelligent workflows and AI-powered
+                    decision-making systems.
+                </p>
+
+            </article>
+
+            <article class="knowledge-card">
+
+                <h3>🌍 Internet of Things</h3>
+
+                <p>
+                    Exploring connected devices, sensor-based
+                    monitoring and real-time data collection.
+                </p>
+
+            </article>
+
+            <article class="knowledge-card">
+
+                <h3>📈 Data Analytics</h3>
+
+                <p>
+                    Interested in extracting useful insights
+                    from datasets and communicating them
+                    through meaningful visualizations.
+                </p>
+
+            </article>
+
+            <article class="knowledge-card">
+
+                <h3>🛠️ Problem Solving</h3>
+
+                <p>
+                    Improving analytical thinking and
+                    developing practical approaches to
+                    technical challenges.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     LEARNING MINDSET
+===================================== -->
+
+<section>
+
+    <div class="container">
+
+        <div class="learning-card">
+
+            <h2>Always Learning. Always Building.</h2>
+
+            <p>
+                I believe skills grow through curiosity,
+                consistent practice and real-world experience.
+                I am continuously exploring new technologies
+                and improving my ability to build meaningful
+                solutions.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     CALL TO ACTION
+===================================== -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>Let's Build Something Together</h2>
+
+        <p>
+            Interested in collaboration, projects or
+            exchanging innovative ideas?
+        </p>
+
+        <a href="contact.html" class="cta-button">
+            Get in Touch →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <p>Let's connect and create something meaningful.</p>
+
+        <div class="social-links">
+
+            <a href="https://github.com/Vinothkumar006"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/vinothkumar-chinnasami-269162358"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="mailto:vinothchinnasami@gmail.com">
+                Email
+            </a>
+
+        </div>
+
+        <p>© 2026 Vinothkumar C. All rights reserved.</p>
+
+    </div>
+
+</footer>
+
+<!-- =====================================
+     LIGHT / DARK MODE JAVASCRIPT
+===================================== -->
+
+<script>
+
+(function () {
+
+    const root = document.documentElement;
+
+    const toggle = document.getElementById("themeToggle");
+
+    const storageKey = "thiranex-theme";
+
+    let savedTheme = "dark";
+
+    try {
+
+        savedTheme =
+            localStorage.getItem(storageKey) || "dark";
+
+    } catch (error) {
+
+        savedTheme = "dark";
+
+    }
+
+    if (savedTheme !== "light" && savedTheme !== "dark") {
+        savedTheme = "dark";
+    }
+
+    function applyTheme(theme) {
+
+        root.setAttribute("data-theme", theme);
+
+        const isDark = theme === "dark";
+
+        toggle.textContent = isDark
+            ? "☀️ Light Mode"
+            : "🌙 Dark Mode";
+
+        toggle.setAttribute(
+            "aria-label",
+            isDark
+                ? "Switch to light theme"
+                : "Switch to dark theme"
+        );
+
+        toggle.setAttribute(
+            "aria-pressed",
+            String(!isDark)
+        );
+
+    }
+
+    applyTheme(savedTheme);
+
+    toggle.addEventListener("click", function () {
+
+        const currentTheme =
+            root.getAttribute("data-theme");
+
+        const newTheme =
+            currentTheme === "dark" ? "light" : "dark";
+
+        applyTheme(newTheme);
+
+        try {
+
+            localStorage.setItem(
+                storageKey,
+                newTheme
+            );
+
+        } catch (error) {
+            // Theme continues to work on the current page.
+        }
+
+    });
+
+})();
+
+</script>
+
+</body>
+</html>
